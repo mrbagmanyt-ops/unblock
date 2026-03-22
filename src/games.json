@@ -1,0 +1,14 @@
+[
+  {
+    "id": "archery",
+    "title": "Archery",
+    "thumbnail": "https://picsum.photos/seed/archery/400/300",
+    "url": "https://bitlifeonline.github.io/ragdoll-archers/"
+  },
+  {
+    "id": "cookie-clicker",
+    "title": "Cookie Clicker",
+    "thumbnail": "https://picsum.photos/seed/cookie/400/300",
+    "url": "https://dnrweqffuwjtx.cloudfront.net/games/2025/unity/cookie-clicker-pro/index.html"
+  }
+]
